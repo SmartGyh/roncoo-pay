@@ -1,7 +1,5 @@
 package com.roncoo.pay.common.core.paymentMachine;
 
-import com.roncoo.pay.common.core.paymentMachine.PaymentEvent;
-import com.roncoo.pay.common.core.paymentMachine.PaymentStatus;
 import com.roncoo.pay.common.core.statusMachine.StateMachineException;
 
 public class PaymentModel {

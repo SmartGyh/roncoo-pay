@@ -13,7 +13,7 @@ public class StatusEventPair<S extends BaseStatus, E extends BaseEvent> {
 
     @Override
     public boolean equals(Object obj) {
-        if (obj instanceof StatusMachine) {
+        if (obj instanceof StatusEventPair) {
             StatusEventPair<S, E> other = (StatusEventPair<S, E>) obj;
             return status.equals(other.status) && event.equals(other.event);
         }
